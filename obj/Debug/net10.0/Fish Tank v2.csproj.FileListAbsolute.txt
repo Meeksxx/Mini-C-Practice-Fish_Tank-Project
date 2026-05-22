@@ -1,0 +1,14 @@
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\bin\Debug\net10.0\Fish Tank v2.exe
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\bin\Debug\net10.0\Fish Tank v2.deps.json
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\bin\Debug\net10.0\Fish Tank v2.runtimeconfig.json
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\bin\Debug\net10.0\Fish Tank v2.dll
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\bin\Debug\net10.0\Fish Tank v2.pdb
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\Fish Tank v2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\Fish Tank v2.AssemblyInfoInputs.cache
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\Fish Tank v2.AssemblyInfo.cs
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\Fish Tank v2.csproj.CoreCompileInputs.cache
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\Fish Tank v2.dll
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\refint\Fish Tank v2.dll
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\Fish Tank v2.pdb
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\Fish Tank v2.genruntimeconfig.cache
+C:\Users\zacme\Dev\Interview Prep Tinker\Fish Tank v2\obj\Debug\net10.0\ref\Fish Tank v2.dll
